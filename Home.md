@@ -8,20 +8,6 @@ More will be added as we explore new use cases.
 
 Each project covers a specific Fabric integration pattern -- SPN authentication, Data Agent APIs, DAX queries, and more. Pick what's relevant to you, ignore the rest.
 
-## Quick Start
-
-1. Clone the repo
-2. Pick a project
-3. Run the script
-4. Enter your SPN creds when prompted
-5. Profit
-
-```bash
-git clone https://github.com/apkola29/fabric.git
-cd fabric/data-agent-spn
-pip install -r requirements.txt
-python fabric_agent.py
-```
 
 ## Projects at a Glance
 

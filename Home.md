@@ -1,18 +1,12 @@
 # Welcome to the Fabric Toolkit Wiki
 
-Your one-stop shop for programmatically talking to Microsoft Fabric -- because clicking buttons in a portal is *so* 2023.
+A growing collection of use cases and scripts for working with Microsoft Fabric programmatically. These are real patterns that came out of hands-on work -- things that turned out to be useful enough to share.
 
-## What's in the Box?
+More will be added as we explore new use cases.
 
-This repo is a collection of Python scripts that let you interact with Microsoft Fabric APIs using Service Principal (SPN) authentication. Think of it as your CLI-powered alternative to the Fabric portal.
+## What's Here
 
-```
-You:     "Hey Fabric, what tables do you have?"
-Fabric:  "dimension_city, dimension_customer, dimension_date..."
-You:     "Cool. Now do that 10,000 times in a loop."
-Portal:  *sweats nervously*
-Script:  "Done."
-```
+Each project covers a specific Fabric integration pattern -- SPN authentication, Data Agent APIs, DAX queries, and more. Pick what's relevant to you, ignore the rest.
 
 ## Quick Start
 
